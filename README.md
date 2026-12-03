@@ -129,41 +129,9 @@ Trap malicious activities and attackers.
 
 ---
 
-# 📊 GitHub Statistics
 
-<p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true"/>
-</p>
-
----
-
-# 🏆 Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&row=1&column=7"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
 
 # 🌐 Connect With Me
 
@@ -173,9 +141,6 @@ Trap malicious activities and attackers.
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-<img src="https://skillicons.dev/icons?i=instagram" />
-</a>
 
 <a href="mohit.parmar130175@marwadiuniversity.ac.in">
 <img src="https://skillicons.dev/icons?i=gmail" />
@@ -183,15 +148,7 @@ Trap malicious activities and attackers.
 
 </p>
 
----
-
-# 🖥️ Visitor Counter
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=brightgreen&style=for-the-badge"/>
-</p>
-
----
+-
 
 # ⚡ Cyber Quote
 
